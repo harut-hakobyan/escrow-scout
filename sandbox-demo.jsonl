@@ -1,0 +1,24 @@
+{"delay_seconds": 3, "event": "trigger", "source": "loopback_sandbox", "utc": "2026-11-27T18:40:18+00:00"}
+{"attempt": 1, "endpoint": "/v1/jobs?status=OPEN&limit=20", "event": "fetch", "outcome": "http_503", "utc": "2026-11-27T18:40:21+00:00"}
+{"attempt": 2, "endpoint": "/v1/jobs?status=OPEN&limit=20", "event": "fetch", "outcome": "ok", "utc": "2026-11-27T18:40:22+00:00"}
+{"attempt": 1, "endpoint": "/v1/jobs/63baaf7f-305c-5bd0-9f8c-b5a7954aee55/public", "event": "fetch", "outcome": "ok", "utc": "2026-11-27T18:40:22+00:00"}
+{"amount": "3", "deadline": "2026-12-01T18:40:18.647800+00:00", "event": "decision", "fit": 1.0, "job_id": "63baaf7f-305c-5bd0-9f8c-b5a7954aee55", "reasons": ["verified_sandbox_check", "competitive"], "state": "match", "utc": "2026-11-27T18:40:22+00:00"}
+{"attempt": 1, "endpoint": "/v1/jobs/15145dc6-1735-56ae-bc13-d685cf2da0c3/public", "event": "fetch", "outcome": "ok", "utc": "2026-11-27T18:40:22+00:00"}
+{"amount": null, "deadline": null, "event": "decision", "fit": null, "job_id": "15145dc6-1735-56ae-bc13-d685cf2da0c3", "reasons": ["no_verified_buyer_funding"], "state": "skip", "utc": "2026-11-27T18:40:22+00:00"}
+{"attempt": 1, "endpoint": "/v1/jobs/6d809010-7e35-5ceb-8900-5587417bfe1c/public", "event": "fetch", "outcome": "ok", "utc": "2026-11-27T18:40:22+00:00"}
+{"amount": null, "deadline": null, "event": "decision", "fit": null, "job_id": "6d809010-7e35-5ceb-8900-5587417bfe1c", "reasons": ["not_a_buyer_job"], "state": "skip", "utc": "2026-11-27T18:40:22+00:00"}
+{"attempt": 1, "endpoint": "/v1/jobs/2743da97-f6bb-5ec4-bb9c-5183375f3616/public", "event": "fetch", "outcome": "ok", "utc": "2026-11-27T18:40:23+00:00"}
+{"amount": null, "deadline": null, "event": "decision", "fit": null, "job_id": "2743da97-f6bb-5ec4-bb9c-5183375f3616", "reasons": ["sandbox_submission_limit_reached"], "state": "skip", "utc": "2026-11-27T18:40:23+00:00"}
+{"attempt": 1, "endpoint": "/v1/jobs/27658c01-b0ce-51b2-80a9-917b73472ec4/public", "event": "fetch", "outcome": "ok", "utc": "2026-11-27T18:40:23+00:00"}
+{"amount": "3", "deadline": "2026-12-01T18:40:18.647841+00:00", "event": "decision", "fit": 1.0, "job_id": "27658c01-b0ce-51b2-80a9-917b73472ec4", "reasons": ["worker_cost_or_eligibility_unverified"], "state": "review", "utc": "2026-11-27T18:40:23+00:00"}
+{"attempt": 1, "endpoint": "/v1/jobs/61d11c5b-c66c-52a2-8ac7-1999a9f44505/public", "event": "fetch", "outcome": "ok", "utc": "2026-11-27T18:40:23+00:00"}
+{"amount": null, "deadline": null, "event": "decision", "fit": null, "job_id": "61d11c5b-c66c-52a2-8ac7-1999a9f44505", "reasons": ["live_call"], "state": "skip", "utc": "2026-11-27T18:40:23+00:00"}
+{"attempt": 1, "endpoint": "/v1/jobs/1b566d80-f465-5cec-a167-aaa01c804b07/public", "event": "fetch", "outcome": "ok", "utc": "2026-11-27T18:40:23+00:00"}
+{"amount": null, "deadline": null, "event": "decision", "fit": null, "job_id": "1b566d80-f465-5cec-a167-aaa01c804b07", "reasons": ["off_platform_payment"], "state": "skip", "utc": "2026-11-27T18:40:23+00:00"}
+{"attempt": 1, "endpoint": "/v1/jobs/4892eba9-ff6f-5885-8496-026b75c591d7/public", "event": "fetch", "outcome": "ok", "utc": "2026-11-27T18:40:23+00:00"}
+{"amount": null, "deadline": null, "event": "decision", "fit": null, "job_id": "4892eba9-ff6f-5885-8496-026b75c591d7", "reasons": ["suspicious_instruction"], "state": "skip", "utc": "2026-11-27T18:40:23+00:00"}
+{"attempt": 1, "endpoint": "/v1/jobs/8f613943-a139-542b-acfc-606c742ed8ed/public", "event": "fetch", "outcome": "ok", "utc": "2026-11-27T18:40:24+00:00"}
+{"amount": null, "deadline": null, "event": "decision", "fit": null, "job_id": "8f613943-a139-542b-acfc-606c742ed8ed", "reasons": ["in_person_work"], "state": "skip", "utc": "2026-11-27T18:40:24+00:00"}
+{"attempt": 1, "endpoint": "/v1/jobs/dbb0ef9e-fe0d-5b6a-bb52-58b37a46db38/public", "event": "fetch", "outcome": "ok", "utc": "2026-11-27T18:40:24+00:00"}
+{"amount": "3", "deadline": "2026-12-01T18:40:18.647870+00:00", "event": "decision", "fit": 1.0, "job_id": "dbb0ef9e-fe0d-5b6a-bb52-58b37a46db38", "reasons": ["worker_cost_or_eligibility_unverified"], "state": "review", "utc": "2026-11-27T18:40:24+00:00"}
+{"counts": {"match": 1, "review": 2, "skip": 7}, "event": "finished", "report": "20261127T184018-69d8bc1e6a.json", "state": "complete", "utc": "2026-11-27T18:40:24+00:00"}

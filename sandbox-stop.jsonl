@@ -1,0 +1,2 @@
+{"delay_seconds": 0, "event": "trigger", "source": "loopback_sandbox", "utc": "2026-11-27T18:40:24+00:00"}
+{"counts": {}, "event": "finished", "report": "20261127T184024-68d29d1efd.json", "state": "cancelled", "utc": "2026-11-27T18:40:25+00:00"}

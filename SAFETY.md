@@ -1,0 +1,9 @@
+# Safety and reliability
+
+- **Network**: only GET on a fixed official API hostname or an explicitly selected IPv4 loopback sandbox. Only the known job list and UUID detail routes. No redirects, credentials, wallet, login, or POST. No access to external links in briefs.
+- **Untrusted text**: primary job text never becomes tool instructions. The small local classifier only votes on task fit. Code verifies funding and rejects unmet hard constraints. Only a sandbox can supply synthetic fee or eligibility fields; public data cannot spoof them.
+- **No payments or public delivery**: the agent never bids, claims, submits, posts, signs, or sends. It writes only new timestamped local report and trace files.
+- **Data minimization**: trace retains job IDs, decisions, public canonical evidence URLs for reviewed records, and structured reasons. No crude content dumps, personal details, keys, or contact data. Public sample traces were reviewed separately from the default private output directory.
+- **Uncertainty**: timeout and transient server failure get at most one retry per endpoint. A missing detail leaves a partial report; it does not create a match. A missing list yields a source error, not a claim that there are no available jobs.
+- **Operator controls**: live JSONL events show trigger, fetch, retry, decision and report; use Ctrl+C/SIGTERM for immediate process cancellation and a STOP file at scheduled-run boundaries. Neither mechanism is a distributed shutdown for other copies of the process.
+- **Known limits**: one public marketplace; only an initial 20 listings per scan; no private account eligibility data, exchange or withdrawal verification, multilingual semantic screening, or quote. No claim of protection against every malicious brief. Guardrails are in code rather than an instruction to a generative model.
